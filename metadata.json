@@ -1,0 +1,6 @@
+{
+  "name": "PathForge AI",
+  "description": "AI-Based Personalized Learning Roadmap and Skill Development Platform for students and job seekers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
